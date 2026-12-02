@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rádiové znalosti – testy | Zásady ochrany soukromí / Privacy Policy</title>
+  <meta name="description" content="Zásady ochrany soukromí aplikace Rádiové znalosti – testy pro Android / Privacy policy of the Rádiové znalosti – testy Android app.">
+  <style>
+    :root {
+      --bg: #ffffff;
+      --fg: #1c1b1f;
+      --muted: #5f5b66;
+      --accent: #2a5db0;
+      --card: #f4f5f9;
+      --border: #dcdde4;
+      --warn-bg: #fff4c2;
+      --warn-fg: #5a4600;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #14151a;
+        --fg: #e6e4ea;
+        --muted: #a9a6b2;
+        --accent: #8cb4ff;
+        --card: #1e2027;
+        --border: #34363f;
+        --warn-bg: #4a3d00;
+        --warn-fg: #ffe9a0;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--fg);
+      font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    }
+    main { max-width: 760px; margin: 0 auto; padding: 24px 16px 64px; }
+    h1 { font-size: 1.8rem; margin: 0 0 4px; }
+    h3 { font-size: 1.05rem; margin: 1.25rem 0 .25rem; }
+    h2 { font-size: 1.25rem; margin: 2rem 0 .5rem; border-bottom: 1px solid var(--border); padding-bottom: 4px; }
+    p, li { color: var(--fg); }
+    ul { padding-left: 1.2rem; }
+    li { margin: .25rem 0; }
+    a { color: var(--accent); }
+    .meta { color: var(--muted); font-size: .9rem; margin-bottom: 1rem; }
+    .lang { display: flex; gap: 8px; margin: 12px 0 8px; }
+    .lang button {
+      font: inherit; padding: 6px 14px; border-radius: 999px; cursor: pointer;
+      border: 1px solid var(--border); background: var(--card); color: var(--fg);
+    }
+    .lang button[aria-pressed="true"] { background: var(--accent); color: var(--bg); border-color: var(--accent); }
+    .box { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 12px 16px; margin: 1rem 0; }
+    table { width: 100%; border-collapse: collapse; margin: .75rem 0; font-size: .95rem; }
+    th, td { text-align: left; vertical-align: top; padding: 8px; border-bottom: 1px solid var(--border); }
+    th { color: var(--muted); font-weight: 600; }
+    .todo { background: var(--warn-bg); color: var(--warn-fg); padding: 0 4px; border-radius: 4px; }
+    body { overflow-wrap: anywhere; }
+    /* Na úzkém displeji se řádky tabulky skládají pod sebe, ať nepřetéká. */
+    @media (max-width: 600px) {
+      table, tbody, tr, th, td { display: block; width: 100%; }
+      th { border-bottom: 0; padding-bottom: 0; }
+      td { padding-top: 2px; }
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body>
+<main>
+
+  <div class="lang" role="group" aria-label="Language / Jazyk">
+    <button type="button" id="btn-cs" aria-pressed="true">Čeština</button>
+    <button type="button" id="btn-en" aria-pressed="false">English</button>
+  </div>
+
+  <!-- ===================== ČESKY ===================== -->
+  <section id="cs" lang="cs">
+    <h1>Zásady ochrany soukromí: Rádiové znalosti – testy</h1>
+    <p class="meta">Platné od <span class="todo">02.12.2026</span> · Aplikace Rádiové znalosti – testy pro Android (ID balíčku <code>cz.palla.radiotest</code>)</p>
+
+    <p>
+      Rádiové znalosti – testy je neoficiální pomůcka k přípravě na zkoušky radioamatérů (HAREC a NOVIC):
+      procvičování otázek, testy nanečisto, přehledy a tabulky a nácvik telegrafie. Aplikaci nevydává Český
+      telekomunikační úřad a není s ním spojena. Tyto zásady vysvětlují, jaké údaje aplikace zpracovává,
+      proč a jaká máte práva.
+    </p>
+
+    <div class="box">
+      <strong>Stručně:</strong> váš pokrok v učení, poznámky a nastavení
+      <strong>zůstávají jen ve vašem zařízení</strong> a nikam se neodesílají. Do online žebříčku se
+      odešle jen přezdívka a vaše výsledky, a to <strong>jen když se do žebříčku sami zapojíte</strong>.
+      Aplikace zobrazuje reklamy (Google AdMob). Reklama za odměnu je <strong>vždy dobrovolná</strong>
+      a nikdy se nezobrazí během testu nebo procvičování.
+    </div>
+
+    <h2>1. Správce údajů a kontakt</h2>
+    <p>
+      Správce: Martin Palla, podnikající fyzická osoba, IČO: 30260957<br>
+      Sadová 1520, 769 01 Holešov, Česká republika<br>
+      Kontakt: <a href="mailto:pallamartas@seznam.cz">pallamartas@seznam.cz</a>
+    </p>
+
+    <h2>2. Údaje uložené jen ve vašem zařízení</h2>
+    <p>Tyto údaje aplikace ukládá lokálně v zařízení a nikam je neodesílá provozovateli:</p>
+    <ul>
+      <li>pokrok v učení (které otázky umíte, plán opakování, historie testů nanečisto, statistiky),</li>
+      <li>vaše poznámky k otázkám,</li>
+      <li>nastavení aplikace (zkouška, obtížnost, jazyk, vzhled, velikost písma),</li>
+      <li>pomocné počítadlo doby používání pro nabídku reklamy a čas, do kdy platí odměna „bez reklamních proužků“.</li>
+    </ul>
+    <p>
+      Odinstalováním aplikace nebo vymazáním jejích dat v systému Android se tyto údaje odstraní.
+    </p>
+    <h3>Záloha pokroku</h3>
+    <p>
+      Funkce „Uložit zálohu“ vytvoří soubor s pokrokem, poznámkami a nastavením. Kam ho uložíte nebo komu
+      ho pošlete, rozhodujete vy. Aplikace ho sama nikam neodesílá.
+    </p>
+    <h3>Zpětná vazba a nahlášení chyby v otázce</h3>
+    <p>
+      Tato tlačítka jen otevřou vaši e-mailovou aplikaci s předvyplněnou zprávou; odeslání je vaše rozhodnutí.
+      Pokud e-mail pošlete, provozovatel uvidí vaši e-mailovou adresu a obsah zprávy a použije je jen k odpovědi
+      a opravě aplikace. E-maily maže nejpozději po 2 letech.
+    </p>
+
+    <h2>3. Žebříček (dobrovolný)</h2>
+    <p>
+      Žebříček je nepovinný. Zapojíte se jen tehdy, když v aplikaci zvolíte „Zapojit se“ a zadáte přezdívku.
+      Účast můžete kdykoli zrušit volbou „Opustit žebříček“ – váš záznam i anonymní účet se okamžitě smažou.
+    </p>
+    <table>
+      <tr><th>Co se ukládá</th><td>Vámi zvolená přezdívka, počet zvládnutých otázek a nejlepší výsledek testu nanečisto (zvlášť pro HAREC a NOVIC) a čas poslední aktualizace.</td></tr>
+      <tr><th>Technické údaje</th><td>Anonymní identifikátor účtu vytvořený službou Firebase Authentication (bez e-mailu a hesla).</td></tr>
+      <tr><th>Co se NEODESÍLÁ</th><td>Jméno, e-mail, poznámky, odpovědi na jednotlivé otázky ani poloha. Prosíme, nepoužívejte jako přezdívku skutečné jméno ani e-mail.</td></tr>
+      <tr><th>Nahlášení přezdívky</th><td>Nevhodnou přezdívku může kdokoli nahlásit (i bez zapojení do žebříčku – použije se jen anonymní účet). Uloží se anonymní identifikátor nahlašujícího, nahlášená přezdívka a čas. Každý může jednu přezdívku nahlásit jen jednou; po 3 nahlášeních se přezdívka v žebříčku skryje, dokud ji vlastník nezmění. Nahlášení vidí jen provozovatel a slouží jen k ochraně žebříčku před sprostými a urážlivými přezdívkami (oprávněný zájem, čl. 6 odst. 1 písm. f) GDPR).</td></tr>
+      <tr><th>Kdo to vidí</th><td>Přezdívku a výsledky vidí ostatní uživatelé aplikace v žebříčku.</td></tr>
+      <tr><th>Účel</th><td>Porovnání výsledků s ostatními uživateli.</td></tr>
+      <tr><th>Právní základ</th><td>Váš souhlas – zapojení do žebříčku (čl. 6 odst. 1 písm. a) GDPR).</td></tr>
+      <tr><th>Doba uchování</th><td>Do opuštění žebříčku. Záznamy, které se 12 měsíců neaktualizovaly, mohou být smazány.</td></tr>
+      <tr><th>Zpracovatel</th><td>Google Ireland Limited / Google LLC (Firebase, databáze Cloud Firestore v EU). Viz <a href="https://firebase.google.com/support/privacy" rel="noopener">firebase.google.com/support/privacy</a>.</td></tr>
+    </table>
+    <p>
+      Aby do žebříčku mohla zapisovat jen pravá aplikace, používá se <strong>Firebase App Check</strong>
+      s ověřením Google Play Integrity. Ověří se, že aplikace pochází z Google Play a běží na nezměněném zařízení;
+      provozovatel z toho o vás žádné údaje nezískává.
+    </p>
+
+    <h2>4. Reklamy (Google AdMob)</h2>
+    <p>
+      Aplikace je zdarma a zobrazuje reklamy společnosti Google (AdMob):
+    </p>
+    <ul>
+      <li><strong>Reklama za odměnu:</strong> zhruba po hodině používání může aplikace v přestávce mezi činnostmi
+        (nikdy během testu, procvičování, zkoušky ani telegrafie) nabídnout krátkou reklamu. Nejdřív se vždy zobrazí okno
+        s popisem odměny a tlačítkem „Ne, děkuji“ – <strong>reklama se přehraje jen po vašem výslovném souhlasu</strong>.
+        Odmítnutím o nic nepřijdete. Reklamu si můžete pustit i sami z menu („Podpořit autora“).
+        Odměnou je čas bez reklamních proužků.</li>
+      <li><strong>Reklamní proužky (bannery)</strong> se mohou zobrazovat na některých obrazovkách.</li>
+    </ul>
+    <p>
+      AdMob může zpracovávat <strong>reklamní identifikátor zařízení</strong>, IP adresu, údaje o zařízení a interakci
+      s reklamou a používat je k zobrazení a měření reklam. Pro uživatele v EHP, ve Spojeném království a ve Švýcarsku
+      se při prvním spuštění zobrazí formulář souhlasu (Google UMP) a reklamy se řídí vaší volbou: se souhlasem
+      mohou být reklamy personalizované, bez souhlasu se zobrazují jen nepersonalizované (omezené) reklamy.
+      Svou volbu můžete kdykoli změnit nebo odvolat v aplikaci v Nastavení → Soukromí a reklama → „Souhlas s reklamou“.
+      Reklamní identifikátor můžete v Androidu resetovat nebo smazat v Nastavení → Google → Reklamy.
+      Více: <a href="https://policies.google.com/technologies/ads" rel="noopener">policies.google.com/technologies/ads</a>.
+    </p>
+    <p>
+      <strong>Uživatelé v USA:</strong> pokud žijete ve státě USA, jehož zákon o ochraně soukromí to upravuje
+      (např. Kalifornie), můžete odmítnout prodej nebo sdílení svých osobních údajů pro personalizované
+      reklamy. Pokud se vás to týká, aplikace vám nabídne formulář s touto volbou a stejnou volbu
+      můžete změnit také v Nastavení → Soukromí a reklama. Po odmítnutí se vám zobrazují reklamy bez personalizace.
+    </p>
+
+    <h2>5. Oprávnění aplikace</h2>
+    <ul>
+      <li><strong>Internet</strong> – žebříček a reklamy.</li>
+      <li><strong>Reklamní ID</strong> – reklamy (AdMob), lze vypnout v nastavení Androidu.</li>
+    </ul>
+    <p>
+      Aplikace nežádá o přístup k poloze, kontaktům, kameře, mikrofonu ani souborům. Soubor zálohy vybíráte
+      sami v systémovém okně. Zvuky Morseovy abecedy si aplikace vytváří sama, nic nenahrává.
+    </p>
+
+    <h2>6. Předávání údajů</h2>
+    <p>
+      Údaje se předávají jen společnosti Google, která pro aplikaci provozuje Firebase a AdMob. Google může údaje
+      zpracovávat i mimo EHP; předání je zajištěno standardními smluvními doložkami EU a rámcem EU–USA pro ochranu
+      osobních údajů. Provozovatel údaje nikomu neprodává.
+    </p>
+
+    <h2>7. Vaše práva</h2>
+    <p>
+      Podle GDPR máte právo na přístup k údajům, jejich opravu, výmaz, omezení zpracování,
+      přenositelnost a vznést námitku, a odvolat souhlas. Odvolání souhlasu nemá vliv na zákonnost zpracování
+      před odvoláním. Většinu práv uplatníte přímo v aplikaci: záznam v žebříčku smažete volbou „Opustit žebříček“,
+      souhlas s reklamou změníte v Nastavení a údaje v zařízení odstraníte odinstalováním. S ostatním nám napište
+      na e-mail výše. Máte také právo podat stížnost u dozorového úřadu – v České republice u
+      <a href="https://www.uoou.gov.cz" rel="noopener">Úřadu pro ochranu osobních údajů</a>.
+    </p>
+    <p>
+      Obyvatelé některých států USA mají podle tamních zákonů navíc právo vědět, jaké údaje se o nich
+      zpracovávají, požádat o jejich výmaz a odmítnout prodej či sdílení osobních údajů pro cílenou
+      reklamu (viz oddíl 4). Za uplatnění těchto práv vás nikdo nebude diskriminovat.
+    </p>
+
+    <h2>8. Děti</h2>
+    <p>
+      Aplikace není určena dětem do 13 let a nezjišťujeme záměrně údaje od dětí. Uživatelé mladší 15 let by
+      se do žebříčku měli zapojit a souhlas s personalizovanou reklamou udělit jen se souhlasem rodiče. Pokud
+      zjistíme, že žebříček bez takového souhlasu používá dítě, jeho záznam smažeme.
+    </p>
+
+    <h2>9. Zabezpečení</h2>
+    <ul>
+      <li>Spojení s Firebase je šifrované (HTTPS).</li>
+      <li>Pravidla databáze dovolí každému uživateli zapsat a smazat jen vlastní záznam v žebříčku a kontrolují, že hodnoty dávají smysl.</li>
+      <li>Data v zařízení jsou ve vyhrazeném úložišti aplikace, kam ostatní aplikace nemají přístup.</li>
+    </ul>
+
+    <h2>10. Změny zásad</h2>
+    <p>
+      Zásady můžeme aktualizovat, např. při přidání nové funkce. Aktuální verze je vždy na této stránce
+      s datem platnosti nahoře. Podstatné změny, které vyžadují váš souhlas, vás vyzveme potvrdit
+      přímo v aplikaci.
+    </p>
+  </section>
+
+  <!-- ===================== ENGLISH ===================== -->
+  <section id="en" lang="en">
+    <h1>Privacy Policy: Rádiové znalosti – testy</h1>
+    <p class="meta">Effective <span class="todo">02.12.2026</span> · Rádiové znalosti – testy Android app (package ID <code>cz.palla.radiotest</code>)</p>
+
+    <p>
+      Rádiové znalosti – testy (Radio Knowledge – Tests) is an unofficial study aid for amateur radio exams
+      (HAREC and NOVICE): practising questions, practice exams, reference tables and Morse code training.
+      It is not published by or affiliated with the Czech Telecommunication Office (ČTÚ). This policy explains
+      what data the app processes, why, and what rights you have.
+    </p>
+
+    <div class="box">
+      <strong>In short:</strong> your learning progress, notes and settings
+      <strong>stay on your device only</strong> and are not sent anywhere. Only a nickname and your results
+      are sent to the online leaderboard, and <strong>only if you choose to join it</strong>.
+      The app shows ads (Google AdMob). Rewarded ads are <strong>always optional</strong>
+      and never appear during a test or practice.
+    </div>
+
+    <h2>1. Controller and contact</h2>
+    <p>
+      Controller: Martin Palla, sole trader, company ID (IČO): 30260957<br>
+      Sadová 1520, 769 01 Holešov, Czech Republic<br>
+      Contact: <a href="mailto:pallamartas@seznam.cz">pallamartas@seznam.cz</a>
+    </p>
+
+    <h2>2. Data stored only on your device</h2>
+    <p>The app stores the following locally on your device and does not send it to the developer:</p>
+    <ul>
+      <li>learning progress (which questions you know, repetition plan, practice-exam history, statistics),</li>
+      <li>your notes on questions,</li>
+      <li>app settings (exam, difficulty, language, theme, font size),</li>
+      <li>a usage-time counter used for the ad offer and the time until which the “no banner ads” reward applies.</li>
+    </ul>
+    <p>
+      Uninstalling the app or clearing its data in Android removes this data.
+    </p>
+    <h3>Progress backup</h3>
+    <p>
+      “Save backup” creates a file with your progress, notes and settings. You decide where to save it or whom
+      to send it to. The app never uploads it by itself.
+    </p>
+    <h3>Feedback and reporting a question error</h3>
+    <p>
+      These buttons only open your e-mail app with a prefilled message; sending it is your decision. If you send it,
+      the developer sees your e-mail address and the message and uses them only to reply and to fix the app.
+      E-mails are deleted within 2 years at the latest.
+    </p>
+
+    <h2>3. Leaderboard (optional)</h2>
+    <p>
+      The leaderboard is optional. You join only if you tap “Join” in the app and enter a nickname.
+      You can leave at any time with “Leave leaderboard” – your entry and the anonymous account are deleted immediately.
+    </p>
+    <table>
+      <tr><th>What is stored</th><td>The nickname you choose, the number of mastered questions and your best practice-exam result (separately for HAREC and NOVICE), and the time of the last update.</td></tr>
+      <tr><th>Technical data</th><td>An anonymous account identifier created by Firebase Authentication (no e-mail or password).</td></tr>
+      <tr><th>What is NOT sent</th><td>Name, e-mail, notes, answers to individual questions or location. Please do not use your real name or e-mail as a nickname.</td></tr>
+      <tr><th>Reporting a nickname</th><td>Anyone can report an inappropriate nickname (even without joining the leaderboard – only an anonymous account is used). The reporter's anonymous identifier, the reported nickname and the time are stored. Each user can report a nickname only once; after 3 reports the nickname is hidden from the leaderboard until its owner changes it. Reports are visible only to the developer and are used solely to protect the leaderboard from vulgar or offensive nicknames (legitimate interest, Art. 6(1)(f) GDPR).</td></tr>
+      <tr><th>Who sees it</th><td>Other app users see your nickname and results in the leaderboard.</td></tr>
+      <tr><th>Purpose</th><td>Comparing results with other users.</td></tr>
+      <tr><th>Legal basis</th><td>Your consent – joining the leaderboard (Art. 6(1)(a) GDPR).</td></tr>
+      <tr><th>Retention</th><td>Until you leave the leaderboard. Entries not updated for 12 months may be deleted.</td></tr>
+      <tr><th>Processor</th><td>Google Ireland Limited / Google LLC (Firebase, Cloud Firestore database in the EU). See <a href="https://firebase.google.com/support/privacy" rel="noopener">firebase.google.com/support/privacy</a>.</td></tr>
+    </table>
+    <p>
+      To make sure only the genuine app can write to the leaderboard, <strong>Firebase App Check</strong>
+      with Google Play Integrity is used. It verifies that the app comes from Google Play and runs on an unmodified
+      device; the developer receives no personal data from this.
+    </p>
+
+    <h2>4. Ads (Google AdMob)</h2>
+    <p>
+      The app is free and shows ads by Google (AdMob):
+    </p>
+    <ul>
+      <li><strong>Rewarded ads:</strong> after roughly an hour of use, the app may offer a short ad during a break
+        between activities (never during a test, practice, exam or Morse training). A window describing the reward
+        with a “No, thanks” button is always shown first – <strong>the ad plays only after you explicitly agree</strong>.
+        Declining costs you nothing. You can also start an ad yourself from the menu (“Support author”).
+        The reward is time without banner ads.</li>
+      <li><strong>Banner ads</strong> may be shown on some screens.</li>
+    </ul>
+    <p>
+      AdMob may process the <strong>advertising ID</strong>, IP address, device information and ad interaction
+      to serve and measure ads. For users in the EEA, the United Kingdom and Switzerland, a consent form
+      (Google UMP) is shown at first launch and ads follow your choice: with consent ads may be personalised,
+      without consent only non-personalised (limited) ads are shown. You can change or withdraw your choice at any
+      time in the app under Settings → Privacy and ads → “Ad consent”.
+      You can reset or delete the advertising ID in Android under Settings → Google → Ads.
+      More: <a href="https://policies.google.com/technologies/ads" rel="noopener">policies.google.com/technologies/ads</a>.
+    </p>
+    <p>
+      <strong>Users in the United States:</strong> if you live in a US state whose privacy law provides for it
+      (e.g. California), you can opt out of the sale or sharing of your personal information for
+      personalized advertising. Where this applies to you, the app offers a form with this choice, and you can
+      change it at any time under Settings → Privacy and ads. After you opt out, you are shown non-personalized ads.
+    </p>
+
+    <h2>5. App permissions</h2>
+    <ul>
+      <li><strong>Internet</strong> – leaderboard and ads.</li>
+      <li><strong>Advertising ID</strong> – ads (AdMob); can be turned off in Android settings.</li>
+    </ul>
+    <p>
+      The app does not request access to location, contacts, camera, microphone or files. You pick a backup file
+      yourself in the system dialog. Morse code sounds are generated by the app; nothing is recorded.
+    </p>
+
+    <h2>6. Data sharing</h2>
+    <p>
+      Data is shared only with Google, which operates Firebase and AdMob for the app. Google may process data
+      outside the EEA; such transfers rely on EU Standard Contractual Clauses and the EU–US Data Privacy Framework.
+      The developer never sells any data.
+    </p>
+
+    <h2>7. Your rights</h2>
+    <p>
+      Under the GDPR you have the right of access, rectification, erasure, restriction of processing,
+      data portability, to object, and to withdraw consent. Withdrawal does not affect the lawfulness of processing
+      before withdrawal. You can exercise most rights directly in the app: delete your leaderboard entry with
+      “Leave leaderboard”, change ad consent in Settings, and remove on-device data by uninstalling. For anything else,
+      write to the e-mail above. You also have the right to lodge a complaint with a supervisory authority – in the
+      Czech Republic the <a href="https://www.uoou.gov.cz" rel="noopener">Office for Personal Data Protection</a>.
+    </p>
+    <p>
+      Residents of certain US states additionally have the right under local laws to know what data is
+      processed about them, to request its deletion, and to opt out of the sale or sharing of personal
+      information for targeted advertising (see section 4). You will not be discriminated against for
+      exercising these rights.
+    </p>
+
+    <h2>8. Children</h2>
+    <p>
+      The app is not intended for children under 13 and we do not knowingly collect data from children. Users under 15
+      should join the leaderboard and consent to personalised ads only with a parent's consent. If we learn that a child
+      uses the leaderboard without such consent, we will delete the entry.
+    </p>
+
+    <h2>9. Security</h2>
+    <ul>
+      <li>Connections to Firebase are encrypted (HTTPS).</li>
+      <li>Database rules allow each user to write and delete only their own leaderboard entry and check that values make sense.</li>
+      <li>On-device data is kept in the app's private storage, which other apps cannot access.</li>
+    </ul>
+
+    <h2>10. Changes to this policy</h2>
+    <p>
+      We may update this policy, e.g. when adding a new feature. The current version is always on this page
+      with its effective date at the top. Where a change requires your consent, we will ask you to confirm
+      it in the app.
+    </p>
+  </section>
+
+</main>
+
+<script>
+  // Přepínání jazyka (bez knihoven). Bez JavaScriptu jsou obě verze viditelné
+  // pod sebou. Výchozí jazyk podle prohlížeče: čeština/slovenština = česky,
+  // jinak anglicky. Odkaz s #en nebo #cs vynutí konkrétní jazyk.
+  (function () {
+    var cs = document.getElementById('cs');
+    var en = document.getElementById('en');
+    var bCs = document.getElementById('btn-cs');
+    var bEn = document.getElementById('btn-en');
+
+    function show(lang) {
+      var isCs = lang === 'cs';
+      cs.hidden = !isCs;
+      en.hidden = isCs;
+      bCs.setAttribute('aria-pressed', String(isCs));
+      bEn.setAttribute('aria-pressed', String(!isCs));
+      document.documentElement.lang = isCs ? 'cs' : 'en';
+    }
+
+    bCs.addEventListener('click', function () { show('cs'); });
+    bEn.addEventListener('click', function () { show('en'); });
+
+    var hash = (location.hash || '').replace('#', '');
+    if (hash === 'en' || hash === 'cs') {
+      show(hash);
+    } else {
+      var nav = (navigator.language || 'cs').toLowerCase();
+      show(nav.indexOf('cs') === 0 || nav.indexOf('sk') === 0 ? 'cs' : 'en');
+    }
+  })();
+</script>
+</body>
+</html>
