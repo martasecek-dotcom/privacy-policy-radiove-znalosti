@@ -114,7 +114,9 @@
     <h3>Záloha pokroku</h3>
     <p>
       Funkce „Uložit zálohu“ vytvoří soubor s pokrokem, poznámkami a nastavením. Kam ho uložíte nebo komu
-      ho pošlete, rozhodujete vy. Aplikace ho sama nikam neodesílá.
+      ho pošlete, rozhodujete vy. Aplikace ho sama nikam neodesílá. Pokud jste zapojeni do žebříčku, obsahuje
+      záloha i vaši přezdívku a náhodný tajný klíč k vašemu záznamu. Díky němu se po přeinstalaci a obnovení
+      zálohy váš záznam v žebříčku převezme. Se zálohou proto zacházejte jako s heslem a neposílejte ji cizím lidem.
     </p>
     <h3>Zpětná vazba a nahlášení chyby v otázce</h3>
     <p>
@@ -130,7 +132,7 @@
     </p>
     <table>
       <tr><th>Co se ukládá</th><td>Vámi zvolená přezdívka, počet zvládnutých otázek a nejlepší výsledek kompletního testu nanečisto (zvlášť pro HAREC a NOVIC) a čas poslední aktualizace.</td></tr>
-      <tr><th>Technické údaje</th><td>Anonymní identifikátor účtu vytvořený službou Firebase Authentication (bez e-mailu a hesla).</td></tr>
+      <tr><th>Technické údaje</th><td>Anonymní identifikátor účtu vytvořený službou Firebase Authentication (bez e-mailu a hesla) a náhodný tajný klíč k záznamu, který nikdo nemůže číst. Slouží jen k převzetí záznamu po obnovení zálohy.</td></tr>
       <tr><th>Co se NEODESÍLÁ</th><td>Jméno, e-mail, poznámky, odpovědi na jednotlivé otázky ani poloha. Prosíme, nepoužívejte jako přezdívku skutečné jméno ani e-mail.</td></tr>
       <tr><th>Nahlášení přezdívky</th><td>Nevhodnou přezdívku může kdokoli nahlásit (i bez zapojení do žebříčku – použije se jen anonymní účet). Uloží se anonymní identifikátor nahlašujícího, nahlášená přezdívka a čas. Každý může jednu přezdívku nahlásit jen jednou; po 3 nahlášeních se přezdívka v žebříčku skryje, dokud ji vlastník nezmění. Nahlášení vidí jen provozovatel a slouží jen k ochraně žebříčku před sprostými a urážlivými přezdívkami (oprávněný zájem, čl. 6 odst. 1 písm. f) GDPR).</td></tr>
       <tr><th>Kdo to vidí</th><td>Přezdívku a výsledky vidí ostatní uživatelé aplikace v žebříčku.</td></tr>
@@ -271,7 +273,9 @@
     <h3>Progress backup</h3>
     <p>
       “Save backup” creates a file with your progress, notes and settings. You decide where to save it or whom
-      to send it to. The app never uploads it by itself.
+      to send it to. The app never uploads it by itself. If you have joined the leaderboard, the backup also contains
+      your nickname and a random secret key to your entry, so that your leaderboard entry can be taken over after
+      reinstalling and restoring the backup. Treat the backup like a password and do not share it with strangers.
     </p>
     <h3>Feedback and reporting a question error</h3>
     <p>
@@ -287,7 +291,7 @@
     </p>
     <table>
       <tr><th>What is stored</th><td>The nickname you choose, the number of mastered questions and your best complete practice-exam result (separately for HAREC and NOVICE), and the time of the last update.</td></tr>
-      <tr><th>Technical data</th><td>An anonymous account identifier created by Firebase Authentication (no e-mail or password).</td></tr>
+      <tr><th>Technical data</th><td>An anonymous account identifier created by Firebase Authentication (no e-mail or password) and a random secret key to your entry that nobody can read. It is used only to take over your entry after restoring a backup.</td></tr>
       <tr><th>What is NOT sent</th><td>Name, e-mail, notes, answers to individual questions or location. Please do not use your real name or e-mail as a nickname.</td></tr>
       <tr><th>Reporting a nickname</th><td>Anyone can report an inappropriate nickname (even without joining the leaderboard – only an anonymous account is used). The reporter's anonymous identifier, the reported nickname and the time are stored. Each user can report a nickname only once; after 3 reports the nickname is hidden from the leaderboard until its owner changes it. Reports are visible only to the developer and are used solely to protect the leaderboard from vulgar or offensive nicknames (legitimate interest, Art. 6(1)(f) GDPR).</td></tr>
       <tr><th>Who sees it</th><td>Other app users see your nickname and results in the leaderboard.</td></tr>
