@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rádiové znalosti | Podmínky použití žebříčku / Leaderboard Terms of Use</title>
+  <meta name="description" content="Podmínky použití žebříčku v aplikaci Rádiové znalosti / Terms of use of the leaderboard in the Rádiové znalosti app.">
+  <style>
+    :root {
+      --bg: #ffffff;
+      --fg: #1c1b1f;
+      --muted: #5f5b66;
+      --accent: #2a5db0;
+      --card: #f4f5f9;
+      --border: #dcdde4;
+      --warn-bg: #fff4c2;
+      --warn-fg: #5a4600;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #14151a;
+        --fg: #e6e4ea;
+        --muted: #a9a6b2;
+        --accent: #8cb4ff;
+        --card: #1e2027;
+        --border: #34363f;
+        --warn-bg: #4a3d00;
+        --warn-fg: #ffe9a0;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--fg);
+      font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    }
+    main { max-width: 760px; margin: 0 auto; padding: 24px 16px 64px; }
+    h1 { font-size: 1.8rem; margin: 0 0 4px; }
+    h3 { font-size: 1.05rem; margin: 1.25rem 0 .25rem; }
+    h2 { font-size: 1.25rem; margin: 2rem 0 .5rem; border-bottom: 1px solid var(--border); padding-bottom: 4px; }
+    p, li { color: var(--fg); }
+    ul { padding-left: 1.2rem; }
+    li { margin: .25rem 0; }
+    a { color: var(--accent); }
+    .meta { color: var(--muted); font-size: .9rem; margin-bottom: 1rem; }
+    .lang { display: flex; gap: 8px; margin: 12px 0 8px; }
+    .lang button {
+      font: inherit; padding: 6px 14px; border-radius: 999px; cursor: pointer;
+      border: 1px solid var(--border); background: var(--card); color: var(--fg);
+    }
+    .lang button[aria-pressed="true"] { background: var(--accent); color: var(--bg); border-color: var(--accent); }
+    .box { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 12px 16px; margin: 1rem 0; }
+    table { width: 100%; border-collapse: collapse; margin: .75rem 0; font-size: .95rem; }
+    th, td { text-align: left; vertical-align: top; padding: 8px; border-bottom: 1px solid var(--border); }
+    th { color: var(--muted); font-weight: 600; }
+    .todo { background: var(--warn-bg); color: var(--warn-fg); padding: 0 4px; border-radius: 4px; }
+    body { overflow-wrap: anywhere; }
+    /* Na úzkém displeji se řádky tabulky skládají pod sebe, ať nepřetéká. */
+    @media (max-width: 600px) {
+      table, tbody, tr, th, td { display: block; width: 100%; }
+      th { border-bottom: 0; padding-bottom: 0; }
+      td { padding-top: 2px; }
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body>
+<main>
+
+  <div class="lang" role="group" aria-label="Language / Jazyk">
+    <button type="button" id="btn-cs" aria-pressed="true">Čeština</button>
+    <button type="button" id="btn-en" aria-pressed="false">English</button>
+  </div>
+
+  <!-- ===================== ČESKY ===================== -->
+  <section id="cs" lang="cs">
+    <h1>Podmínky použití žebříčku: Rádiové znalosti</h1>
+    <p class="meta">Platné od 24.12.2026 · Aplikace Rádiové znalosti pro Android (ID balíčku <code>cz.palla.radiotest</code>)</p>
+
+    <div class="box">
+      <strong>Stručně:</strong> žebříček je dobrovolný. Zvolte si slušnou přezdívku, která není vaším skutečným jménem,
+      nepodvádějte a respektujte ostatní. Nevhodnou přezdívku můžete nahlásit a kteréhokoli uživatele si můžete skrýt.
+      Za porušení pravidel může být přezdívka nebo celý záznam odstraněn. Bez souhlasu s těmito podmínkami se
+      do žebříčku zapojit nelze.
+    </div>
+
+    <h2>1. Čeho se podmínky týkají</h2>
+    <p>
+      Tyto podmínky platí pro online žebříček v aplikaci Rádiové znalosti (dále „žebříček“). Zbytek aplikace
+      (učení, testy, telegrafie, přehledy, poznámky) funguje bez účtu a bez žebříčku a tyto podmínky se ho netýkají.
+      Provozovatelem je Martin Palla, IČO: 30260957, Sadová 1520, 769 01 Holešov, Česká republika,
+      kontakt <a href="mailto:pallamartas@seznam.cz">pallamartas@seznam.cz</a>.
+    </p>
+
+    <h2>2. Zapojení a souhlas</h2>
+    <ul>
+      <li>Účast v žebříčku je dobrovolná. Zapojíte se volbou „Zapojit se“, zadáním přezdívky a zaškrtnutím souhlasu
+        s těmito podmínkami. Bez souhlasu se zapojit nelze.</li>
+      <li>Je-li vám méně než 15 let, smíte se zapojit jen se svolením rodiče nebo jiného zákonného zástupce.</li>
+      <li>Při podstatné změně podmínek vás aplikace při příštím otevření žebříčku požádá o nový souhlas.
+        Pokud nesouhlasíte, můžete žebříček opustit a smazat svá data.</li>
+    </ul>
+
+    <h2>3. Pravidla pro přezdívky</h2>
+    <p>Přezdívka je veřejně vidět všem uživatelům aplikace. Přezdívka nesmí:</p>
+    <ul>
+      <li>být vaším skutečným jménem, e-mailem, telefonním číslem ani jiným osobním údajem (váš nebo cizí),</li>
+      <li>být sprostá, urážlivá, ponižující, výhrůžná, rasistická, sexuální ani podněcovat k nenávisti či násilí,</li>
+      <li>propagovat nelegální činnost, drogy, zbraně nebo hazard,</li>
+      <li>vydávat se za jinou osobu, za provozovatele aplikace, Český telekomunikační úřad nebo jinou instituci,</li>
+      <li>obsahovat reklamu, odkazy nebo cizí ochranné známky.</li>
+    </ul>
+    <p>Aplikace zjevně nevhodná slova sama odmítne, ale odpovědnost za přezdívku nesete vy.</p>
+
+    <h2>4. Férová hra</h2>
+    <p>
+      Výsledky v žebříčku vznikají jen používáním aplikace. Je zakázáno výsledky jakkoli uměle upravovat, používat
+      upravenou aplikaci, zapisovat do databáze jinou cestou než z aplikace nebo jinak obcházet její ochranu.
+    </p>
+
+    <h2>5. Nahlášení a skrytí uživatelů</h2>
+    <ul>
+      <li><strong>Nahlášení:</strong> u každé cizí přezdívky je v nabídce (⋮) volba „Nahlásit přezdívku“.
+        Po 3 nahlášeních od různých uživatelů se přezdívka všem skryje, dokud ji vlastník nezmění.</li>
+      <li><strong>Skrytí uživatele (blokování):</strong> volbou „Skrýt tohoto uživatele“ si kohokoli skryjete jen pro sebe.
+        Skryté uživatele najdete dole v žebříčku pod „Skrytí uživatelé“ a můžete je kdykoli zase zobrazit.</li>
+      <li><strong>Závažné případy</strong> (např. výhrůžky, osobní údaje jiné osoby) nám prosím napište na
+        <a href="mailto:pallamartas@seznam.cz">pallamartas@seznam.cz</a>. Hlášení prověříme bez zbytečného odkladu.</li>
+    </ul>
+
+    <h2>6. Porušení pravidel</h2>
+    <p>
+      Vůči nevhodnému obsahu a zneužívání uplatňujeme nulovou toleranci. Při porušení těchto podmínek může
+      provozovatel přezdívku skrýt nebo záznam v žebříčku smazat, a to i bez předchozího upozornění. Při opakovaném
+      nebo závažném porušení může uživateli účast v žebříčku znemožnit. Ostatní funkce aplikace zůstávají dostupné.
+    </p>
+
+    <h2>7. Odchod ze žebříčku</h2>
+    <p>
+      Žebříček můžete kdykoli opustit volbou „Opustit žebříček a smazat data“. Váš záznam i anonymní účet se
+      okamžitě smažou. Pokrok v telefonu zůstane.
+    </p>
+
+    <h2>8. Odpovědnost</h2>
+    <p>
+      Žebříček je bezplatná doplňková služba bez záruky nepřetržité dostupnosti. Výsledky v žebříčku jsou jen
+      orientační, nejsou oficiálním hodnocením a nemají vliv na skutečnou zkoušku u ČTÚ. Provozovatel nenese
+      odpovědnost za přezdívky zvolené jinými uživateli, nevhodný obsah ale po nahlášení odstraní.
+    </p>
+
+    <h2>9. Osobní údaje</h2>
+    <p>
+      Jak zacházíme s údaji v žebříčku, popisují
+      <a href="./#cs">Zásady ochrany soukromí</a> (oddíl 3). Tyto podmínky jsou samostatný dokument a zásady nenahrazují.
+    </p>
+  </section>
+
+  <!-- ===================== ENGLISH ===================== -->
+  <section id="en" lang="en">
+    <h1>Leaderboard Terms of Use: Rádiové znalosti</h1>
+    <p class="meta">Effective 24.12.2026 · Rádiové znalosti Android app (package ID <code>cz.palla.radiotest</code>)</p>
+
+    <div class="box">
+      <strong>In short:</strong> the leaderboard is optional. Choose a decent nickname that is not your real name,
+      don't cheat and respect others. You can report an inappropriate nickname and hide any user for yourself.
+      Breaking the rules may lead to removal of the nickname or the whole entry. You cannot join the leaderboard
+      without agreeing to these terms.
+    </div>
+
+    <h2>1. Scope</h2>
+    <p>
+      These terms apply to the online leaderboard in the Rádiové znalosti app (the “leaderboard”). The rest of the app
+      (learning, tests, telegraphy, reference tables, notes) works without an account and without the leaderboard
+      and is not covered by these terms. The operator is Martin Palla, company ID 30260957, Sadová 1520,
+      769 01 Holešov, Czech Republic, contact <a href="mailto:pallamartas@seznam.cz">pallamartas@seznam.cz</a>.
+    </p>
+
+    <h2>2. Joining and consent</h2>
+    <ul>
+      <li>Joining the leaderboard is optional. You join by choosing “Join”, entering a nickname and ticking your
+        agreement to these terms. You cannot join without agreeing.</li>
+      <li>If you are under 15, you may join only with the permission of a parent or legal guardian.</li>
+      <li>If these terms change significantly, the app will ask for your agreement again the next time you open
+        the leaderboard. If you don't agree, you can leave the leaderboard and delete your data.</li>
+    </ul>
+
+    <h2>3. Nickname rules</h2>
+    <p>Your nickname is visible to all users of the app. A nickname must not:</p>
+    <ul>
+      <li>be your real name, e-mail, phone number or other personal data (yours or someone else’s),</li>
+      <li>be vulgar, offensive, degrading, threatening, racist or sexual, or incite hatred or violence,</li>
+      <li>promote illegal activity, drugs, weapons or gambling,</li>
+      <li>impersonate another person, the app operator, the Czech Telecommunication Office or any other institution,</li>
+      <li>contain advertising, links or third-party trademarks.</li>
+    </ul>
+    <p>The app rejects obviously inappropriate words automatically, but you are responsible for your nickname.</p>
+
+    <h2>4. Fair play</h2>
+    <p>
+      Leaderboard results come only from using the app. It is forbidden to manipulate results in any way, to use a
+      modified app, to write to the database other than through the app or to otherwise bypass its protection.
+    </p>
+
+    <h2>5. Reporting and hiding users</h2>
+    <ul>
+      <li><strong>Reporting:</strong> every other user’s nickname has a “Report nickname” option in its menu (⋮).
+        After 3 reports from different users the nickname is hidden for everyone until its owner changes it.</li>
+      <li><strong>Hiding a user (blocking):</strong> “Hide this user” hides anyone for you only. Hidden users are listed
+        at the bottom of the leaderboard under “Hidden users”, where you can show them again at any time.</li>
+      <li><strong>Serious cases</strong> (e.g. threats, someone else’s personal data) please report to
+        <a href="mailto:pallamartas@seznam.cz">pallamartas@seznam.cz</a>. We review reports without undue delay.</li>
+    </ul>
+
+    <h2>6. Breaking the rules</h2>
+    <p>
+      We have zero tolerance for objectionable content and abuse. If these terms are broken, the operator may hide
+      the nickname or delete the leaderboard entry, even without prior notice. For repeated or serious violations the
+      operator may prevent the user from taking part in the leaderboard. All other app features remain available.
+    </p>
+
+    <h2>7. Leaving the leaderboard</h2>
+    <p>
+      You can leave the leaderboard at any time with “Leave leaderboard and delete data”. Your entry and anonymous
+      account are deleted immediately. Your progress on the phone stays.
+    </p>
+
+    <h2>8. Liability</h2>
+    <p>
+      The leaderboard is a free additional service with no guarantee of continuous availability. Leaderboard results
+      are for guidance only, are not an official assessment and have no effect on the real exam at the Czech
+      Telecommunication Office. The operator is not responsible for nicknames chosen by other users but will remove
+      inappropriate content once it is reported.
+    </p>
+
+    <h2>9. Personal data</h2>
+    <p>
+      How we handle leaderboard data is described in the
+      <a href="./#en">Privacy Policy</a> (section 3). These terms are a separate document and do not replace it.
+    </p>
+  </section>
+
+</main>
+
+<script>
+  // Přepínání jazyka (bez knihoven). Bez JavaScriptu jsou obě verze viditelné
+  // pod sebou. Výchozí jazyk podle prohlížeče: čeština/slovenština = česky,
+  // jinak anglicky. Odkaz s #en nebo #cs vynutí konkrétní jazyk.
+  (function () {
+    var cs = document.getElementById('cs');
+    var en = document.getElementById('en');
+    var bCs = document.getElementById('btn-cs');
+    var bEn = document.getElementById('btn-en');
+
+    function show(lang) {
+      var isCs = lang === 'cs';
+      cs.hidden = !isCs;
+      en.hidden = isCs;
+      bCs.setAttribute('aria-pressed', String(isCs));
+      bEn.setAttribute('aria-pressed', String(!isCs));
+      document.documentElement.lang = isCs ? 'cs' : 'en';
+    }
+
+    bCs.addEventListener('click', function () { show('cs'); });
+    bEn.addEventListener('click', function () { show('en'); });
+
+    var hash = (location.hash || '').replace('#', '');
+    if (hash === 'en' || hash === 'cs') {
+      show(hash);
+    } else {
+      var nav = (navigator.language || 'cs').toLowerCase();
+      show(nav.indexOf('cs') === 0 || nav.indexOf('sk') === 0 ? 'cs' : 'en');
+    }
+  })();
+</script>
+</body>
+</html>
